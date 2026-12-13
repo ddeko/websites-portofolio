@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a quote | Selat Lines</title>
+<meta name="description" content="Request a freight quote from Selat Lines: tell us the cargo, the two ports and the service. The ops desk replies within one working day.">
+<link rel="canonical" href="https://selatlines.example/contact.html">
+<meta property="og:url" content="https://selatlines.example/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Selat Lines">
+<meta property="og:title" content="Request a quote | Selat Lines">
+<meta property="og:description" content="Request a freight quote from Selat Lines: tell us the cargo, the two ports and the service. The ops desk replies within one working day.">
+<meta property="og:image" content="/assets/logistics/352.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E2B4A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22%230E2B4A%22%2F%3E%3Crect%20x%3D%225%22%20y%3D%2217%22%20width%3D%2222%22%20height%3D%229%22%20fill%3D%22%23FF5B1A%22%20stroke%3D%22%230B0C0C%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%229%22%20y%3D%229%22%20width%3D%228%22%20height%3D%228%22%20fill%3D%22%23E7E7E2%22%2F%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="./css/site.css">
+<script>(function(){var q=function(e){var v=e.viewTransition;if(!v)return;if(matchMedia("(prefers-reduced-motion: reduce)").matches)v.skipTransition();[v.ready,v.finished,v.updateCallbackDone].forEach(function(p){p&&p.catch(function(){})});};addEventListener("pageswap",q);addEventListener("pagereveal",q);})();</script>
+
+</head>
+<body data-page="contact">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar" data-bar>
+  <a class="brand" href="./" aria-label="Selat Lines, home"><span class="brand__box" aria-hidden="true"></span><span class="brand__word">Selat<span> Lines</span></span></a>
+  <nav class="nav" aria-label="Main">
+    <ul class="nav__list"><li><a class="nav__link" href="services.html"><span>Services</span></a></li><li><a class="nav__link" href="network.html"><span>Network</span></a></li><li><a class="nav__link" href="about.html"><span>About</span></a></li><li><a class="nav__link" href="track.html"><span>Track</span></a></li></ul>
+  </nav>
+  <a class="btn btn--orange bar__cta" href="contact.html" aria-current="page"><span>Request a quote</span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-open><span>Menu</span></button>
+</header>
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden data-menu>
+  <div class="menu__top"><span class="mono">Selat Lines / menu</span><button class="menu-btn menu-btn--close" type="button" data-menu-close><span>Close</span></button></div>
+  <ul class="menu__list">
+    <li><a href="./">Home</a></li>
+    <li><a href="services.html">Services</a></li><li><a href="network.html">Network</a></li><li><a href="about.html">About</a></li><li><a href="track.html">Track</a></li>
+    <li><a href="contact.html" aria-current="page">Request a quote</a></li>
+  </ul>
+  <p class="menu__foot mono">Ops desk 24 h: +62 811 0000 4471 (fictional)</p>
+</div>
+<main id="main" tabindex="-1">
+<section class="page-hero page-hero--tight">
+  <p class="page-hero__code mono">Form QTE-1 / Quote request</p>
+  <h1 class="page-hero__title" data-lines>Request a quote.</h1>
+  <p class="page-hero__lede">Fill in what you know. A person on the ops desk prices it and replies within one working day, usually the same afternoon.</p>
+  <dl class="docbox mono"><div><dt>Reply</dt><dd>Within 1 working day</dd></div><div><dt>Ops desk</dt><dd>24 hours, every day</dd></div><div><dt>Phone</dt><dd>+62 811 0000 4471</dd></div><div><dt>Note</dt><dd>Demo form, nothing is sent</dd></div></dl>
+</section>
+
+<section class="quote">
+  <form class="qform" data-testid="contact-form" novalidate data-quote-form>
+    <fieldset class="qform__set">
+      <legend class="qform__legend mono">1 Shipper</legend>
+      <div class="field"><label for="q-name">Your name</label><input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="q-name-e"><p class="field__error" id="q-name-e"></p></div>
+      <div class="field"><label for="q-company">Company</label><input id="q-company" name="company" type="text" autocomplete="organization" required aria-describedby="q-company-e"><p class="field__error" id="q-company-e"></p></div>
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email" required aria-describedby="q-email-e"><p class="field__error" id="q-email-e"></p></div>
+      <div class="field"><label for="q-phone">Phone <span class="opt">optional</span></label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </fieldset>
+    <fieldset class="qform__set">
+      <legend class="qform__legend mono">2 Cargo</legend>
+      <div class="field"><label for="q-service">Service</label>
+        <select id="q-service" name="service" required aria-describedby="q-service-e">
+          <option value="">Choose a service</option>
+          <option>Sea freight</option><option>Inter-island trucking</option><option>Warehousing</option><option>Last mile</option><option>Not sure yet</option>
+        </select><p class="field__error" id="q-service-e"></p></div>
+      <div class="field field--half"><label for="q-from">From port</label>
+        <select id="q-from" name="from" required aria-describedby="q-from-e">
+          <option value="">Choose</option><option>TAM Teluk Ambar</option><option>SLB Sela Besar</option><option>RKT Rakit</option><option>KLG Kalong</option><option>WTD Watu Dua</option><option>NRA Nara</option><option>LTR Lontar</option><option>Other island</option>
+        </select><p class="field__error" id="q-from-e"></p></div>
+      <div class="field field--half"><label for="q-to">To port</label>
+        <select id="q-to" name="to" required aria-describedby="q-to-e">
+          <option value="">Choose</option><option>TAM Teluk Ambar</option><option>SLB Sela Besar</option><option>RKT Rakit</option><option>KLG Kalong</option><option>WTD Watu Dua</option><option>NRA Nara</option><option>LTR Lontar</option><option>Other island</option>
+        </select><p class="field__error" id="q-to-e"></p></div>
+      <div class="field field--half"><label for="q-weight">Weight in kg <span class="opt">optional</span></label><input id="q-weight" name="weight" type="text" inputmode="numeric"></div>
+      <div class="field field--half"><label for="q-date">Ready from <span class="opt">optional</span></label><input id="q-date" name="ready" type="date"></div>
+      <div class="field"><label for="q-msg">What is it, and how is it packed?</label><textarea id="q-msg" name="message" rows="5" required aria-describedby="q-msg-e" placeholder="For example: 12 pallets of floor tiles, 1.1 t each, shrink wrapped"></textarea><p class="field__error" id="q-msg-e"></p></div>
+    </fieldset>
+    <div class="field field--check"><input id="q-ok" name="consent" type="checkbox" required aria-describedby="q-ok-e"><label for="q-ok">Selat Lines may contact me about this quote.</label><p class="field__error" id="q-ok-e"></p></div>
+    <button class="btn btn--orange btn--big" type="submit"><span>Send quote request</span></button>
+    <p class="field__hint mono">This is a demo form. Nothing is sent anywhere.</p>
+  </form>
+
+  <div class="receipt" data-testid="form-success" hidden tabindex="-1">
+    <p class="stamp">Received</p>
+    <h2 class="receipt__h">Thanks, your request is on the ops desk.</h2>
+    <dl class="waybill__grid mono">
+      <div><dt>Reference</dt><dd data-rc="ref">QTE-0000</dd></div>
+      <div><dt>Service</dt><dd data-rc="service"></dd></div>
+      <div><dt>Route</dt><dd data-rc="route"></dd></div>
+      <div><dt>Reply by</dt><dd>Next working day, 17:00</dd></div>
+    </dl>
+    <p>Demo only: no email was sent. <a class="link" href="./">Back to the home page</a></p>
+  </div>
+
+  <aside class="offices" aria-labelledby="off-h">
+    <h2 class="h3" id="off-h">Gates and desks</h2>
+    <ul class="offices__list">
+      <li><p class="mono offices__code">TAM</p><p><strong>Head office and Gudang 4</strong><br>Jalan Dermaga, Teluk Ambar<br>Gate 05:00 to 23:00</p></li>
+      <li><p class="mono offices__code">SLB</p><p><strong>North desk</strong><br>Pelabuhan Baru, Sela Besar<br>Gate 06:00 to 22:00</p></li>
+      <li><p class="mono offices__code">WTD</p><p><strong>East gate</strong><br>Jalan Karang 2, Watu Dua<br>Gate 06:00 to 22:00</p></li>
+    </ul>
+    <p class="offices__phone"><span class="mono">Ops desk, 24 h</span><br><a class="link" href="tel:+6281100004471">+62 811 0000 4471</a></p>
+  </aside>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="foot__grid">
+    <div class="foot__col">
+      <h2 class="foot__h">Company</h2>
+      <ul><li><a href="about.html">About Selat</a></li><li><a href="services.html">All services</a></li><li><a href="network.html">Ports and lanes</a></li><li><a href="contact.html">Request a quote</a></li></ul>
+    </div>
+    <div class="foot__col">
+      <h2 class="foot__h">Services</h2>
+      <ul><li><a href="service-sea.html">Sea freight</a></li><li><a href="service-road.html">Inter-island trucking</a></li><li><a href="service-warehouse.html">Warehousing</a></li><li><a href="service-lastmile.html">Last mile</a></li></ul>
+    </div>
+    <div class="foot__col">
+      <h2 class="foot__h">Head office</h2>
+      <p class="mono">Gudang 4, Jalan Dermaga<br>Teluk Ambar, Saruma<br>Ops desk 24 h<br>+62 811 0000 4471</p>
+    </div>
+    <div class="foot__col foot__col--wide">
+      <h2 class="foot__h">Colophon</h2>
+      <p class="foot__small">Concept site for a design portfolio. Selat Lines, the Saruma islands, every port, vessel, figure and person here are fictional. Photos are placeholders from Unsplash via Picsum by Ksenia Kudelkina, John Maravelakis, Justin Leibow, Marcelo Quinan, Tiago Aguiar, Dillon McIntosh, Mikkel Schmidt, Barcelona, Caleb George, Erez Attias, müllermarc, Anton Sulsky, Calvin Chin.</p>
+    </div>
+  </div>
+  <div class="foot__mark" aria-hidden="true" data-swell><span>S</span><span>E</span><span>L</span><span>A</span><span>T</span></div>
+  <div class="foot__bottom mono"><span>Selat Lines, est. 1987 (fictional)</span><a href="#main" class="foot__top">Back to top</a></div>
+</footer>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

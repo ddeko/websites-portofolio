@@ -1,0 +1,113 @@
+title: Selat Lines | Sea, road and warehouse freight in the Saruma islands
+description: Selat Lines moves cargo between 41 islands of the Saruma archipelago: a weekly ship loop, inter-island trucking, bonded warehouses and last-mile vans on one waybill.
+page: home
+nav: home
+---
+<section class="hero">
+  <div class="hero__copy">
+    <p class="hero__kicker mono">Saruma archipelago freight, since 1987</p>
+    <h1 class="hero__title" data-lines>Freight for 41 islands on one waybill.</h1>
+    <p class="hero__lede">One weekly ship loop through seven ports, trucks waiting at every ramp, three bonded warehouses and vans for the last street. You book once and follow one number.</p>
+    <div class="hero__actions">
+      <a class="btn btn--orange" href="contact.html"><span>Request a quote</span></a>
+      <a class="btn" href="track.html"><span>Track a waybill</span></a>
+    </div>
+  </div>
+  <figure class="hero__media frame">
+    <img src="/assets/logistics/617.jpg" width="1200" height="900" alt="A rust-red crane barge moored in still water at dawn, a city skyline low on the horizon" fetchpriority="high" decoding="async">
+    <figcaption class="mono"><span>IMG 617</span> Crane barge on a still morning tide.</figcaption>
+  </figure>
+  <div class="stack" aria-hidden="true" data-swell>
+    <span class="stack__box" style="--c:var(--orange)">S</span><span class="stack__box" style="--c:var(--navy);--t:var(--ground)">E</span><span class="stack__box" style="--c:var(--yellow)">L</span><span class="stack__box" style="--c:var(--ink);--t:var(--ground)">A</span><span class="stack__box" style="--c:var(--orange)">T</span>
+  </div>
+</section>
+
+<section class="voyage" data-voyage aria-labelledby="voyage-h">
+  <div class="voyage__stage">
+    <div class="voyage__head">
+      <h2 id="voyage-h" class="h2">The weekly loop</h2>
+      <p>Six legs and 604 nautical miles. KM Sela 3 leaves Teluk Ambar every Monday at 06:00 and is back on the home berth by Saturday night. Scroll to sail it.</p>
+      <ol class="sched mono" aria-label="Sailing schedule">
+        <li><span>Mon</span><span>TAM to SLB</span><span>86 nm</span></li>
+        <li><span>Tue</span><span>SLB to KLG</span><span>142 nm</span></li>
+        <li><span>Wed</span><span>KLG to WTD</span><span>74 nm</span></li>
+        <li><span>Thu</span><span>WTD to NRA</span><span>118 nm</span></li>
+        <li><span>Fri</span><span>NRA to LTR</span><span>96 nm</span></li>
+        <li><span>Sat</span><span>LTR to TAM</span><span>88 nm</span></li>
+      </ol>
+    </div>
+    <div class="voyage__chart frame frame--navy">
+      {{chart id="loop" mode="voyage" title="The Selat Lines weekly loop" desc="Chart of the Saruma islands. The weekly loop runs Teluk Ambar, Sela Besar, Kalong, Watu Dua, Nara, Lontar and back to Teluk Ambar. Feeder lanes run from Rakit."}}
+    </div>
+    <div class="manifest" data-manifest>
+      <div class="manifest__row manifest__row--title"><span>Voyage manifest</span><span data-m="voy">SL-49</span></div>
+      <dl class="manifest__grid">
+        <div><dt>Leg</dt><dd data-m="leg">1 / 6</dd></div>
+        <div><dt>Day</dt><dd data-m="day">Mon</dd></div>
+        <div><dt>From</dt><dd data-m="from">TAM Teluk Ambar</dd></div>
+        <div><dt>To</dt><dd data-m="to">SLB Sela Besar</dd></div>
+        <div><dt>Leg distance</dt><dd data-m="nm">86 nm</dd></div>
+        <div><dt>Logged</dt><dd data-m="log">0 nm</dd></div>
+      </dl>
+      <div class="manifest__bar" aria-hidden="true"><span data-m="bar"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="services-index" aria-labelledby="svc-h">
+  <div class="section-head">
+    <h2 id="svc-h" class="h2">Four ways we carry it</h2>
+    <p>Each service books on its own. Most customers use two or three on the same waybill.</p>
+  </div>
+  <ul class="rows">
+    <li><a class="row" href="service-sea.html"><span class="row__code mono">SEA</span><span class="row__name">Sea freight</span><span class="row__note">FCL, LCL and break bulk on the weekly loop</span><img class="row__img" src="/assets/logistics/266.jpg" width="1200" height="900" alt="" loading="lazy" decoding="async"><span class="row__arrow" aria-hidden="true">→</span></a></li>
+    <li><a class="row" href="service-road.html"><span class="row__code mono">ROAD</span><span class="row__name">Inter-island trucking</span><span class="row__note">Trucks that roll on and off at Rakit and Nara</span><img class="row__img" src="/assets/logistics/88.jpg" width="1200" height="900" alt="" loading="lazy" decoding="async"><span class="row__arrow" aria-hidden="true">→</span></a></li>
+    <li><a class="row" href="service-warehouse.html"><span class="row__code mono">SHELF</span><span class="row__name">Warehousing</span><span class="row__note">Bonded sheds in Teluk Ambar, Sela Besar and Watu Dua</span><img class="row__img" src="/assets/logistics/1033.jpg" width="1200" height="900" alt="" loading="lazy" decoding="async"><span class="row__arrow" aria-hidden="true">→</span></a></li>
+    <li><a class="row" href="service-lastmile.html"><span class="row__code mono">DOOR</span><span class="row__name">Last mile</span><span class="row__note">Vans and boats to the shop, clinic or jetty</span><img class="row__img" src="/assets/logistics/183.jpg" width="1200" height="900" alt="" loading="lazy" decoding="async"><span class="row__arrow" aria-hidden="true">→</span></a></li>
+  </ul>
+</section>
+
+<section class="facts" aria-labelledby="facts-h">
+  <h2 id="facts-h" class="visually-hidden">Selat Lines in numbers</h2>
+  <dl class="facts__grid">
+    <div><dt>Islands with a weekly call or a van</dt><dd data-count>41</dd></div>
+    <div><dt>Ports on the loop and feeders</dt><dd data-count>7</dd></div>
+    <div><dt>Trucks and vans on the road</dt><dd data-count>64</dd></div>
+    <div><dt>Bonded warehouses</dt><dd data-count>3</dd></div>
+  </dl>
+</section>
+
+<section class="journey" aria-labelledby="journey-h">
+  <div class="section-head">
+    <h2 id="journey-h" class="h2">What happens after you book</h2>
+    <p>A pallet of tiles from Teluk Ambar to a hardware shop on Lontar, as it really moves.</p>
+  </div>
+  <ol class="journey__steps">
+    <li class="slip"><span class="slip__time mono">Fri 10:00</span><h3>Booked</h3><p>Your quote turns into a waybill number by email. Collection is set for the afternoon.</p></li>
+    <li class="slip"><span class="slip__time mono">Fri 15:30</span><h3>Collected</h3><p>A Selat truck picks up at your gate and weighs the pallet at our Gudang 4 scale.</p></li>
+    <li class="slip"><span class="slip__time mono">Mon 06:00</span><h3>Sailed</h3><p>The pallet rides in a shared 20 ft box. Lontar is leg five, Friday morning.</p></li>
+    <li class="slip"><span class="slip__time mono">Fri 14:10</span><h3>Delivered</h3><p>The landing craft beaches at Lontar and a van takes it the last 3 km. Signed for on a phone.</p></li>
+  </ol>
+</section>
+
+<section class="track-teaser" aria-labelledby="tt-h">
+  <div class="track-teaser__copy">
+    <h2 id="tt-h" class="h2">Got a waybill number?</h2>
+    <p>Try the demo tracker with <span class="mono">SLT-4471-0920</span>. It shows every scan from gate to door.</p>
+  </div>
+  <form class="waybill-form" action="track.html" method="get">
+    <label class="waybill-form__label mono" for="tt-wb">Waybill no.</label>
+    <input class="waybill-form__input mono" id="tt-wb" name="wb" type="text" placeholder="SLT-0000-0000" autocomplete="off" spellcheck="false">
+    <button class="btn btn--ink" type="submit"><span>Track (demo)</span></button>
+  </form>
+</section>
+
+<section class="cutoff">
+  <figure class="cutoff__media">
+    <img src="/assets/logistics/266.jpg" width="1200" height="900" alt="Three cargo ships waiting on a flat grey horizon" loading="lazy" decoding="async">
+  </figure>
+  <div class="cutoff__card">
+    <p class="cutoff__big">Cut-off for Monday’s sailing is Saturday 14:00 at any Selat gate.</p>
+    <a class="btn btn--orange" href="contact.html"><span>Book this week</span></a>
+  </div>
+</section>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blank garment | Sandang Works</title>
+  <meta name="description" content="Spec sheet, tier pricing, size chart and MOQ for a Sandang Works blank garment." />
+  <meta property="og:title" content="Blank garment | Sandang Works" />
+  <meta property="og:description" content="Spec sheet, tier pricing, size chart and MOQ for a Sandang Works blank garment." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/garment-oem/755.jpg" />
+  <link rel="canonical" href="https://sandangworks.example/product.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#E9EAE5" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23121416'/%3E%3Cpath d='M8 23 L24 9 M8 9 h7 M17 23 h7' stroke='%23E9EAE5' stroke-width='2.4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/site.css" />
+</head>
+<body data-page="product">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="site-header" class="site-header"></header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <div class="pagehead" style="padding-bottom:20px">
+        <ol class="crumbs" aria-label="Breadcrumb"><li><a href="index.html">Sandang Works</a></li><li><a href="shop.html">Blanks</a></li><li aria-current="page" id="crumb">Garment</li></ol>
+      </div>
+      <div class="pdp" id="pdp">
+        <div class="pdp__media">
+          <figure class="pdp__sheet" id="sheet" aria-label="Technical flat"></figure>
+          <figure class="pdp__photo" id="photo"></figure>
+        </div>
+        <div class="pdp__buy">
+          <div>
+            <p class="label" id="ref">Ref</p>
+            <h1 id="title">Loading garment</h1>
+          </div>
+          <p id="blurb"></p>
+          <div class="pdp__price" aria-live="polite"><b id="unit"></b><span id="unit-note"></span></div>
+          <form id="buy" class="buyrow" novalidate>
+            <div id="opts" class="buyrow"></div>
+            <div class="field">
+              <label for="qty">Quantity, pieces</label>
+              <div class="qty"><button type="button" data-step="-1" aria-label="Fewer pieces">−</button><input id="qty" name="qty" type="number" inputmode="numeric" /><button type="button" data-step="1" aria-label="More pieces">+</button></div>
+              <p class="field__hint" id="moq-hint"></p>
+            </div>
+            <p class="nudge" id="nudge" aria-live="polite"></p>
+            <div class="linetotal"><span>Line total, ex. PPN</span><b id="line"></b></div>
+            <button class="btn btn--ink btn--block" type="submit" data-testid="add-to-cart" data-fill><span class="btn__fill" aria-hidden="true"></span><span>Add to order sheet</span></button>
+            <p class="note">30% deposit at checkout, balance after final QC. Need your own label or print? <a class="link" href="quote.html">Build an OEM quote</a>.</p>
+          </form>
+          <table class="tiers" id="tiers"></table>
+        </div>
+      </div>
+      <section class="specs" aria-label="Specifications">
+        <div>
+          <h2 class="h2">Spec sheet</h2>
+          <table class="table" id="spec"></table>
+        </div>
+        <div>
+          <h2 class="h2">Size chart, cm</h2>
+          <div class="tablewrap"><table class="table" id="chart"></table></div>
+          <p class="note" style="margin-top:12px">Flat measurements, tolerance ±1.5 cm. Chest measured 2 cm below armhole.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script type="module" src="./js/product.js"></script>
+</body>
+</html>

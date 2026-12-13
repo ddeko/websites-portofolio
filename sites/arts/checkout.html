@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>{const q=(e)=>{const v=e.viewTransition;if(v){v.ready.catch(()=>{});v.finished.catch(()=>{});v.updateCallbackDone&&v.updateCallbackDone.catch(()=>{});}};addEventListener("pagereveal",q);addEventListener("pageswap",q);}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | Galeri Sela</title>
+  <meta name="description" content="Delivery, insured shipping and payment for your works from Galeri Sela, Yogyakarta.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Galeri Sela">
+  <meta property="og:title" content="Checkout | Galeri Sela">
+  <meta property="og:description" content="Delivery, insured shipping and payment for your works from Galeri Sela, Yogyakarta.">
+  <meta property="og:image" content="/assets/arts/523.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://galerisela.example/checkout.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Crect x='7' y='5' width='17' height='21' fill='none' stroke='%23141414' stroke-width='2.5'/%3E%3Ccircle cx='26' cy='27' r='4' fill='%23c41e16'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>/* view transitions only between gallery pages; swallow aborted-transition rejections */(function(){var q=function(v){if(!v)return;[v.ready,v.finished,v.updateCallbackDone].forEach(function(p){p&&p.catch(function(){})})};var g=/(\/|index|shop|product|artists)(\.html)?$/;addEventListener('pagereveal',function(e){q(e.viewTransition)});addEventListener('pageswap',function(e){var v=e.viewTransition;q(v);var to=e.activation&&e.activation.entry&&e.activation.entry.url;if(v&&(!to||!g.test(new URL(to).pathname)||!g.test(location.pathname)))v.skipTransition()})})();</script>
+  <script type="module" src="js/checkout.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Checkout steps"><ol><li><a href="cart.html">Cart</a></li><li aria-current="step">Details and payment</li><li>Pay</li><li>Track</li></ol></nav>
+      <div class="phead"><h1><em>Checkout</em></h1><p>Your works are crated by the gallery and insured for their full price until they reach you.</p></div>
+      <div id="checkout"><div class="cartgrid">
+        <form id="co" novalidate>
+          <fieldset class="cblock"><legend>Contact</legend>
+            <div class="fgrid"><div class="field full"><label for="f-name">Full name</label>
+            <input id="f-name" name="name" type="text" required autocomplete="name" aria-describedby="e-name"><span class="err" id="e-name"></span></div><div class="field "><label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" required autocomplete="email" aria-describedby="e-email"><span class="err" id="e-email"></span></div><div class="field "><label for="f-phone">Phone or WhatsApp</label>
+            <input id="f-phone" name="phone" type="tel" required autocomplete="tel" aria-describedby="e-phone"><span class="err" id="e-phone"></span></div></div>
+          </fieldset>
+          <fieldset class="cblock"><legend>Delivery address</legend>
+            <div class="fgrid"><div class="field full"><label for="f-address">Street and number</label>
+            <input id="f-address" name="address" type="text" required autocomplete="street-address" aria-describedby="e-address"><span class="err" id="e-address"></span></div><div class="field "><label for="f-city">City</label>
+            <input id="f-city" name="city" type="text" required autocomplete="address-level2" aria-describedby="e-city"><span class="err" id="e-city"></span></div><div class="field "><label for="f-postal">Postal code</label>
+            <input id="f-postal" name="postal" type="text" required autocomplete="postal-code" inputmode="numeric" aria-describedby="e-postal"><span class="err" id="e-postal"></span></div>
+            <div class="field full"><label for="f-country">Country</label><select id="f-country" name="country" required autocomplete="country-name" aria-describedby="e-country">
+              <option value="">Choose a country</option><option selected>Indonesia</option><option>Singapore</option><option>Malaysia</option><option>Australia</option><option>Japan</option><option>Netherlands</option><option>Germany</option><option>France</option><option>United Kingdom</option><option>United States</option><option>Other</option></select><span class="err" id="e-country"></span></div></div>
+          </fieldset>
+          <fieldset class="cblock"><legend>Insured shipping</legend>
+            <div class="radios" id="ship-opts"></div>
+            <p class="err" id="e-shipping"></p>
+          </fieldset>
+          <fieldset class="cblock"><legend>Payment</legend>
+            <div class="paygroups" id="pay-opts"></div>
+            <p class="err" id="e-payment"></p>
+          </fieldset>
+          <fieldset class="cblock"><legend>Certificate and notes</legend>
+            <div class="field"><label for="f-notes">Name on the certificate, or notes for the courier (optional)</label><textarea id="f-notes" name="notes"></textarea></div>
+            <label class="check"><input type="checkbox" name="terms" required> <span>I have read the condition report terms and the 14 day return policy.</span></label>
+            <p class="err" id="e-terms"></p>
+          </fieldset>
+          <button class="btn btn--wide" type="submit" data-testid="place-order"><span>Place order</span> <span class="arr" aria-hidden="true">→</span></button>
+          <p class="form-err" id="form-err" role="alert"></p>
+        </form>
+        <aside class="summary" aria-labelledby="sum-h" id="sum"></aside>
+      </div></div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+</body>
+</html>

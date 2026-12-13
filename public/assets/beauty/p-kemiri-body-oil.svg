@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500"><defs>
+  <linearGradient id="kemg" x1="0" x2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".75"/>
+    <stop offset=".18" stop-color="#f2d58b" stop-opacity=".55"/>
+    <stop offset=".55" stop-color="#f2d58b" stop-opacity=".78"/>
+    <stop offset=".86" stop-color="#a8782a" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#fff" stop-opacity=".6"/>
+  </linearGradient>
+  <linearGradient id="keml" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#f2d58b" stop-opacity=".25"/>
+    <stop offset="1" stop-color="#a8782a" stop-opacity=".95"/>
+  </linearGradient>
+  <linearGradient id="kemc" x1="0" x2="1">
+    <stop offset="0" stop-color="#2b3a2f"/>
+    <stop offset=".35" stop-color="#fff" stop-opacity=".55"/>
+    <stop offset=".5" stop-color="#2b3a2f"/>
+    <stop offset="1" stop-color="#0f2a1f" stop-opacity=".9"/>
+  </linearGradient>
+  <radialGradient id="kems" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#0f2a1f" stop-opacity=".32"/>
+    <stop offset="1" stop-color="#0f2a1f" stop-opacity="0"/>
+  </radialGradient>
+</defs><ellipse cx="200" cy="452" rx="96" ry="12" fill="url(#kems)"/>
+  <rect x="180" y="90" width="40" height="70" rx="8" fill="url(#kemc)"/>
+  <path d="M182 156 h36 v36 q78 30 78 120 v90 q0 48 -48 48 h-96 q-48 0 -48 -48 v-90 q0 -90 78 -120z" fill="url(#kemg)"/>
+  <path d="M116 300 q8 -50 84 -50 q76 0 84 50 v100 q0 38 -38 38 h-92 q-38 0 -38 -38z" fill="url(#keml)"/>
+  <g><rect x="150" y="300" width="100" height="90" rx="6" fill="#f4f7f2" opacity=".9"/>
+  <text x="200" y="337.8" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#0f2a1f" letter-spacing="-.4">embun</text>
+  <text x="200" y="364.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.695652173913043" fill="#3b5547" letter-spacing=".5">KEMIRI BODY OIL</text>
+  <rect x="194" y="373.8" width="12" height="3" rx="1.5" fill="#a8782a"/></g><rect x="120" y="236" width="9" height="170" rx="4.5" fill="#fff" opacity=".55"/><rect x="136" y="246" width="3" height="102" rx="1.5" fill="#fff" opacity=".35"/></svg>

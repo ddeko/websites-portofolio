@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500"><defs>
+  <linearGradient id="pang" x1="0" x2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".75"/>
+    <stop offset=".18" stop-color="#9fd09a" stop-opacity=".55"/>
+    <stop offset=".55" stop-color="#9fd09a" stop-opacity=".78"/>
+    <stop offset=".86" stop-color="#2f6b3e" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#fff" stop-opacity=".6"/>
+  </linearGradient>
+  <linearGradient id="panl" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#9fd09a" stop-opacity=".25"/>
+    <stop offset="1" stop-color="#2f6b3e" stop-opacity=".95"/>
+  </linearGradient>
+  <linearGradient id="panc" x1="0" x2="1">
+    <stop offset="0" stop-color="#cfe3c6"/>
+    <stop offset=".35" stop-color="#fff" stop-opacity=".55"/>
+    <stop offset=".5" stop-color="#cfe3c6"/>
+    <stop offset="1" stop-color="#0f2a1f" stop-opacity=".9"/>
+  </linearGradient>
+  <radialGradient id="pans" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#0f2a1f" stop-opacity=".32"/>
+    <stop offset="1" stop-color="#0f2a1f" stop-opacity="0"/>
+  </radialGradient>
+</defs><ellipse cx="200" cy="452" rx="92" ry="12" fill="url(#pans)"/>
+  <rect x="186" y="78" width="28" height="22" rx="4" fill="url(#panc)"/>
+  <path d="M200 80 h46 a6 6 0 0 1 6 6 v6 h-52z" fill="url(#panc)"/>
+  <rect x="172" y="98" width="56" height="58" rx="10" fill="url(#panc)"/>
+  <rect x="122" y="150" width="156" height="300" rx="34" fill="url(#pang)"/>
+  <rect x="132" y="232" width="136" height="210" rx="26" fill="url(#panl)"/>
+  <g><rect x="150" y="270" width="100" height="92" rx="6" fill="#f4f7f2" opacity=".9"/>
+  <text x="200" y="308.64" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#0f2a1f" letter-spacing="-.4">embun</text>
+  <text x="200" y="336.24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.695652173913043" fill="#3b5547" letter-spacing=".5">PANDAN GEL CLEANSER</text>
+  <rect x="194" y="345.44" width="12" height="3" rx="1.5" fill="#2f6b3e"/></g><rect x="138" y="172" width="9" height="250" rx="4.5" fill="#fff" opacity=".55"/><rect x="154" y="182" width="3" height="150" rx="1.5" fill="#fff" opacity=".35"/></svg>

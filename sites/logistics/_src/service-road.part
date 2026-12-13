@@ -1,0 +1,62 @@
+title: Inter-island trucking | Selat Lines ro-ro road freight
+description: Loaded Selat trucks cross the Saruma straits on the Rakit ro-ro ferry and keep driving, with no transhipment. Three crossings a day, reefer trucks available.
+page: service
+nav: services
+og: 88
+---
+<section class="svc-hero" style="--c:var(--yellow)">
+  <p class="svc-hero__code mono" aria-hidden="true">ROAD</p>
+  <div class="svc-hero__copy">
+    <p class="mono svc-hero__crumb"><a href="services.html">Services</a> / Inter-island trucking</p>
+    <h1 class="svc-hero__title" data-lines>Trucks that cross the strait still loaded.</h1>
+    <p class="svc-hero__lede">The truck that leaves your gate is the truck that arrives. It drives onto the ferry at Rakit, rolls off on the other side and carries on to the address. Nobody touches the cargo in between.</p>
+  </div>
+  <dl class="spec">
+    <div><dt>Crossings</dt><dd>07:00, 12:30, 18:00 daily</dd></div>
+    <div><dt>Cut-off</dt><dd>2 hours before the ferry</dd></div>
+    <div><dt>Fleet</dt><dd>38 rigid and tractor units</dd></div>
+    <div><dt>Reefer</dt><dd>9 units, minus 20 °C to 12 °C</dd></div>
+  </dl>
+</section>
+
+<figure class="wide frame">
+  <img src="/assets/logistics/88.jpg" width="1200" height="900" alt="Aerial black and white view of trucks and cars on a multi-lane road" loading="lazy" decoding="async">
+  <figcaption class="mono"><span>IMG 88</span> Morning traffic on the Ambar bypass.</figcaption>
+</figure>
+
+<section class="svc-map">
+  <div class="svc-map__copy">
+    <h2 class="h2">Four feeder lanes out of Rakit</h2>
+    <p>Rakit sits in the middle of the group, so every big island is one short crossing away. The ferry runs at night when the loop ship is in port.</p>
+    <a class="link" href="network.html">Open the full network chart</a>
+  </div>
+  <div class="svc-map__chart frame frame--navy">{{chart id="road-chart" mode="static" focus="RKT-TAM,RKT-SLB,RKT-KLG,RKT-NRA" title="Trucking feeder lanes" desc="The four ro-ro feeder lanes from Rakit to Teluk Ambar, Sela Besar, Kalong and Nara highlighted."}}</div>
+</section>
+
+<section class="options" aria-labelledby="opt-h">
+  <h2 id="opt-h" class="h2">What you can book</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-labelledby="opt-h">
+    <table class="table">
+      <thead><tr><th scope="col">Product</th><th scope="col">For</th><th scope="col">Priced by</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Full truck</th><td>Up to 24 t or 33 pallets</td><td>Per trip, ferry included</td></tr>
+        <tr><th scope="row">Part load</th><td>From one pallet</td><td>Per pallet space</td></tr>
+        <tr><th scope="row">Reefer truck</th><td>Chilled and frozen</td><td>Per trip, set point logged</td></tr>
+        <tr><th scope="row">Container haulage</th><td>Boxes off the loop ship</td><td>Per box, per zone</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="steps" aria-labelledby="steps-h">
+  <h2 id="steps-h" class="h2">One trip, one driver</h2>
+  <ol class="steps__list">
+    <li class="slip"><h3>Collect</h3><p>The driver checks the seal number against your waybill and photographs the load.</p></li>
+    <li class="slip"><h3>Cross</h3><p>Priority boarding on the Rakit ferry. The reefer stays plugged in on deck.</p></li>
+    <li class="slip"><h3>Deliver</h3><p>Same driver, same seal. You get the photo and signature within a minute.</p></li>
+  </ol>
+</section>
+
+<nav class="next" aria-label="Next service">
+  <a class="next__link" href="service-warehouse.html"><span class="mono">Next service</span><span class="next__name">Warehousing</span><span class="next__arrow" aria-hidden="true">→</span></a>
+</nav>

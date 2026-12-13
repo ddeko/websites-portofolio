@@ -1,0 +1,74 @@
+title: Services | Selat Lines sea, road, warehouse and last-mile freight
+description: Four services on one waybill: sea freight on the weekly loop, inter-island trucking by ro-ro, bonded warehousing and last-mile delivery across the Saruma islands.
+page: services
+nav: services
+og: 266
+---
+<section class="page-hero">
+  <p class="page-hero__code mono">Doc SVC-04 / Service list</p>
+  <h1 class="page-hero__title" data-lines>Four services, one number on the paperwork.</h1>
+  <p class="page-hero__lede">Book a single leg or the whole chain. Each service has its own cut-offs and rates, and they all hand over to each other on the same waybill.</p>
+  <dl class="docbox mono"><div><dt>Services</dt><dd>4, bookable alone</dd></div><div><dt>Paperwork</dt><dd>1 waybill per shipment</dd></div><div><dt>Quote reply</dt><dd>1 working day</dd></div><div><dt>Sea cut-off</dt><dd>Saturday 14:00</dd></div></dl>
+</section>
+
+<ul class="containers">
+  <li class="box" style="--c:var(--orange)">
+    <a class="box__link" href="service-sea.html">
+      <span class="box__code mono">SEA</span>
+      <h2 class="box__name">Sea freight</h2>
+      <p class="box__text">Full and shared containers, break bulk and project cargo on KM Sela 3, our 148 TEU geared vessel.</p>
+      <dl class="box__spec mono"><div><dt>Departs</dt><dd>Mon 06:00, TAM</dd></div><div><dt>Cut-off</dt><dd>Sat 14:00</dd></div><div><dt>Ports</dt><dd>6 on the loop</dd></div></dl>
+      <span class="box__go"><span>Sea freight details</span><span aria-hidden="true">→</span></span>
+    </a>
+  </li>
+  <li class="box" style="--c:var(--yellow)">
+    <a class="box__link" href="service-road.html">
+      <span class="box__code mono">ROAD</span>
+      <h2 class="box__name">Inter-island trucking</h2>
+      <p class="box__text">Loaded trucks cross on the Rakit ro-ro and keep driving. No transhipment, no second handling.</p>
+      <dl class="box__spec mono"><div><dt>Departs</dt><dd>Daily, 3 crossings</dd></div><div><dt>Cut-off</dt><dd>2 h before ferry</dd></div><div><dt>Fleet</dt><dd>38 trucks</dd></div></dl>
+      <span class="box__go"><span>Trucking details</span><span aria-hidden="true">→</span></span>
+    </a>
+  </li>
+  <li class="box" style="--c:var(--navy);--t:var(--ground)">
+    <a class="box__link" href="service-warehouse.html">
+      <span class="box__code mono">SHELF</span>
+      <h2 class="box__name">Warehousing</h2>
+      <p class="box__text">Bonded and general storage, cross-dock and pick and pack, a short forklift ride from the berth.</p>
+      <dl class="box__spec mono"><div><dt>Sites</dt><dd>TAM, SLB, WTD</dd></div><div><dt>Space</dt><dd>14,200 m²</dd></div><div><dt>Customs</dt><dd>Bonded</dd></div></dl>
+      <span class="box__go"><span>Warehousing details</span><span aria-hidden="true">→</span></span>
+    </a>
+  </li>
+  <li class="box" style="--c:var(--ground-2)">
+    <a class="box__link" href="service-lastmile.html">
+      <span class="box__code mono">DOOR</span>
+      <h2 class="box__name">Last mile</h2>
+      <p class="box__text">Vans on the big islands, longboats to the villages without a road. Photo and signature on delivery.</p>
+      <dl class="box__spec mono"><div><dt>Reach</dt><dd>41 islands</dd></div><div><dt>Window</dt><dd>2 h slots</dd></div><div><dt>Proof</dt><dd>Photo + signature</dd></div></dl>
+      <span class="box__go"><span>Last mile details</span><span aria-hidden="true">→</span></span>
+    </a>
+  </li>
+</ul>
+
+<section class="compare" aria-labelledby="cmp-h">
+  <div class="section-head">
+    <h2 id="cmp-h" class="h2">Which one do I need?</h2>
+    <p>Rules of thumb from the ops desk. Ask if your cargo does not fit.</p>
+  </div>
+  <div class="table-wrap" tabindex="0" role="region" aria-labelledby="cmp-h">
+    <table class="table">
+      <thead><tr><th scope="col">Your cargo</th><th scope="col">Usually</th><th scope="col">Typical door to door</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">A full container of building material</th><td>SEA + ROAD</td><td>4 to 6 days</td></tr>
+        <tr><th scope="row">Fresh fish or vaccines</th><td>ROAD via Rakit, reefer</td><td>Same or next day</td></tr>
+        <tr><th scope="row">Imported stock waiting for customs</th><td>SHELF bonded, then DOOR</td><td>On release</td></tr>
+        <tr><th scope="row">Twenty parcels to village shops</th><td>DOOR</td><td>1 to 3 days</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="cta-band">
+  <p class="cta-band__text">Not sure? Send the cargo and the two addresses.</p>
+  <a class="btn btn--ink" href="contact.html"><span>Request a quote</span></a>
+</section>

@@ -1,0 +1,68 @@
+title: Request a quote | Selat Lines
+description: Request a freight quote from Selat Lines: tell us the cargo, the two ports and the service. The ops desk replies within one working day.
+page: contact
+nav: contact
+og: 352
+---
+<section class="page-hero page-hero--tight">
+  <p class="page-hero__code mono">Form QTE-1 / Quote request</p>
+  <h1 class="page-hero__title" data-lines>Request a quote.</h1>
+  <p class="page-hero__lede">Fill in what you know. A person on the ops desk prices it and replies within one working day, usually the same afternoon.</p>
+  <dl class="docbox mono"><div><dt>Reply</dt><dd>Within 1 working day</dd></div><div><dt>Ops desk</dt><dd>24 hours, every day</dd></div><div><dt>Phone</dt><dd>+62 811 0000 4471</dd></div><div><dt>Note</dt><dd>Demo form, nothing is sent</dd></div></dl>
+</section>
+
+<section class="quote">
+  <form class="qform" data-testid="contact-form" novalidate data-quote-form>
+    <fieldset class="qform__set">
+      <legend class="qform__legend mono">1 Shipper</legend>
+      <div class="field"><label for="q-name">Your name</label><input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="q-name-e"><p class="field__error" id="q-name-e"></p></div>
+      <div class="field"><label for="q-company">Company</label><input id="q-company" name="company" type="text" autocomplete="organization" required aria-describedby="q-company-e"><p class="field__error" id="q-company-e"></p></div>
+      <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email" required aria-describedby="q-email-e"><p class="field__error" id="q-email-e"></p></div>
+      <div class="field"><label for="q-phone">Phone <span class="opt">optional</span></label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+    </fieldset>
+    <fieldset class="qform__set">
+      <legend class="qform__legend mono">2 Cargo</legend>
+      <div class="field"><label for="q-service">Service</label>
+        <select id="q-service" name="service" required aria-describedby="q-service-e">
+          <option value="">Choose a service</option>
+          <option>Sea freight</option><option>Inter-island trucking</option><option>Warehousing</option><option>Last mile</option><option>Not sure yet</option>
+        </select><p class="field__error" id="q-service-e"></p></div>
+      <div class="field field--half"><label for="q-from">From port</label>
+        <select id="q-from" name="from" required aria-describedby="q-from-e">
+          <option value="">Choose</option><option>TAM Teluk Ambar</option><option>SLB Sela Besar</option><option>RKT Rakit</option><option>KLG Kalong</option><option>WTD Watu Dua</option><option>NRA Nara</option><option>LTR Lontar</option><option>Other island</option>
+        </select><p class="field__error" id="q-from-e"></p></div>
+      <div class="field field--half"><label for="q-to">To port</label>
+        <select id="q-to" name="to" required aria-describedby="q-to-e">
+          <option value="">Choose</option><option>TAM Teluk Ambar</option><option>SLB Sela Besar</option><option>RKT Rakit</option><option>KLG Kalong</option><option>WTD Watu Dua</option><option>NRA Nara</option><option>LTR Lontar</option><option>Other island</option>
+        </select><p class="field__error" id="q-to-e"></p></div>
+      <div class="field field--half"><label for="q-weight">Weight in kg <span class="opt">optional</span></label><input id="q-weight" name="weight" type="text" inputmode="numeric"></div>
+      <div class="field field--half"><label for="q-date">Ready from <span class="opt">optional</span></label><input id="q-date" name="ready" type="date"></div>
+      <div class="field"><label for="q-msg">What is it, and how is it packed?</label><textarea id="q-msg" name="message" rows="5" required aria-describedby="q-msg-e" placeholder="For example: 12 pallets of floor tiles, 1.1 t each, shrink wrapped"></textarea><p class="field__error" id="q-msg-e"></p></div>
+    </fieldset>
+    <div class="field field--check"><input id="q-ok" name="consent" type="checkbox" required aria-describedby="q-ok-e"><label for="q-ok">Selat Lines may contact me about this quote.</label><p class="field__error" id="q-ok-e"></p></div>
+    <button class="btn btn--orange btn--big" type="submit"><span>Send quote request</span></button>
+    <p class="field__hint mono">This is a demo form. Nothing is sent anywhere.</p>
+  </form>
+
+  <div class="receipt" data-testid="form-success" hidden tabindex="-1">
+    <p class="stamp">Received</p>
+    <h2 class="receipt__h">Thanks, your request is on the ops desk.</h2>
+    <dl class="waybill__grid mono">
+      <div><dt>Reference</dt><dd data-rc="ref">QTE-0000</dd></div>
+      <div><dt>Service</dt><dd data-rc="service"></dd></div>
+      <div><dt>Route</dt><dd data-rc="route"></dd></div>
+      <div><dt>Reply by</dt><dd>Next working day, 17:00</dd></div>
+    </dl>
+    <p>Demo only: no email was sent. <a class="link" href="./">Back to the home page</a></p>
+  </div>
+
+  <aside class="offices" aria-labelledby="off-h">
+    <h2 class="h3" id="off-h">Gates and desks</h2>
+    <ul class="offices__list">
+      <li><p class="mono offices__code">TAM</p><p><strong>Head office and Gudang 4</strong><br>Jalan Dermaga, Teluk Ambar<br>Gate 05:00 to 23:00</p></li>
+      <li><p class="mono offices__code">SLB</p><p><strong>North desk</strong><br>Pelabuhan Baru, Sela Besar<br>Gate 06:00 to 22:00</p></li>
+      <li><p class="mono offices__code">WTD</p><p><strong>East gate</strong><br>Jalan Karang 2, Watu Dua<br>Gate 06:00 to 22:00</p></li>
+    </ul>
+    <p class="offices__phone"><span class="mono">Ops desk, 24 h</span><br><a class="link" href="tel:+6281100004471">+62 811 0000 4471</a></p>
+  </aside>
+</section>

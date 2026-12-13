@@ -1,0 +1,14 @@
+title: Off the chart (404) | Selat Lines
+description: This page is not on any Selat Lines manifest. Head back to the home port or track a waybill.
+page: notfound
+nav: none
+---
+<section class="lost">
+  <div class="lost__chart frame frame--navy">{{chart id="lost-chart" mode="lost" title="Empty chart" desc="The Saruma chart with the vessel drifting outside every lane."}}</div>
+  <div class="lost__copy">
+    <p class="page-hero__code mono">Error 404 / Not on manifest</p>
+    <h1 class="page-hero__title">This page sailed without its paperwork.</h1>
+    <p>The address you followed is not on any manifest. It may have moved, or the link was mistyped.</p>
+    <div class="hero__actions"><a class="btn btn--orange" href="./"><span>Back to home port</span></a><a class="btn" href="track.html"><span>Track a waybill</span></a></div>
+  </div>
+</section>

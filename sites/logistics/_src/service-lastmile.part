@@ -1,0 +1,59 @@
+title: Last mile | Selat Lines vans and longboats to 41 islands
+description: Last-mile delivery across the Saruma islands: vans on the big islands, longboats to villages without a road, two-hour slots, photo and signature proof.
+page: service
+nav: services
+og: 124
+---
+<section class="svc-hero" style="--c:var(--ground-2)">
+  <p class="svc-hero__code mono" aria-hidden="true">DOOR</p>
+  <div class="svc-hero__copy">
+    <p class="mono svc-hero__crumb"><a href="services.html">Services</a> / Last mile</p>
+    <h1 class="svc-hero__title" data-lines>The last street, and the last jetty.</h1>
+    <p class="svc-hero__lede">On the six big islands a van brings it to the door. On the other 35, a longboat takes it to the village jetty, where the shopkeeper signs on the boatman’s phone.</p>
+  </div>
+  <dl class="spec">
+    <div><dt>Reach</dt><dd>41 islands, 212 villages</dd></div>
+    <div><dt>Slots</dt><dd>2 hour windows, 07:00 to 19:00</dd></div>
+    <div><dt>Fleet</dt><dd>24 vans, 2 longboats</dd></div>
+    <div><dt>Proof</dt><dd>Photo, signature, GPS point</dd></div>
+  </dl>
+</section>
+
+<div class="duo">
+  <figure class="frame">
+    <img src="/assets/logistics/183.jpg" width="1200" height="900" alt="A weathered grey van parked in a line of traffic" loading="lazy" decoding="async">
+    <figcaption class="mono"><span>IMG 183</span> On the road.</figcaption>
+  </figure>
+  <figure class="frame">
+    <img src="/assets/logistics/124.jpg" width="1200" height="900" alt="A small red wooden boat alone on clear teal water, seen from above" loading="lazy" decoding="async">
+    <figcaption class="mono"><span>IMG 124</span> On the water.</figcaption>
+  </figure>
+</div>
+
+<section class="options" aria-labelledby="opt-h">
+  <h2 id="opt-h" class="h2">What you can book</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-labelledby="opt-h">
+    <table class="table">
+      <thead><tr><th scope="col">Product</th><th scope="col">For</th><th scope="col">Priced by</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Parcel</th><td>Up to 30 kg</td><td>Per parcel, per zone</td></tr>
+        <tr><th scope="row">Pallet drop</th><td>Shops, clinics, building sites</td><td>Per pallet, tail lift included</td></tr>
+        <tr><th scope="row">Jetty drop</th><td>Villages without a road</td><td>Per kg, boat zone</td></tr>
+        <tr><th scope="row">Cash on delivery</th><td>Sellers on the islands</td><td>1.5 percent of value</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="steps" aria-labelledby="steps-h">
+  <h2 id="steps-h" class="h2">The last hour</h2>
+  <ol class="steps__list">
+    <li class="slip"><h3>Slot</h3><p>The receiver picks a two hour window by text message the day before.</p></li>
+    <li class="slip"><h3>On the way</h3><p>A second text when the van or boat is one stop away.</p></li>
+    <li class="slip"><h3>Signed</h3><p>Photo, signature and GPS point are added to the waybill the moment it is handed over.</p></li>
+  </ol>
+</section>
+
+<nav class="next" aria-label="Next service">
+  <a class="next__link" href="service-sea.html"><span class="mono">Next service</span><span class="next__name">Sea freight</span><span class="next__arrow" aria-hidden="true">→</span></a>
+</nav>

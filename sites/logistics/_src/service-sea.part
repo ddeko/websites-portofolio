@@ -1,0 +1,62 @@
+title: Sea freight | Selat Lines weekly loop, FCL, LCL and break bulk
+description: Sea freight on KM Sela 3: a fixed weekly loop through six Saruma ports with full containers, shared containers, break bulk and a ship's own crane.
+page: service
+nav: services
+og: 657
+---
+<section class="svc-hero" style="--c:var(--orange)">
+  <p class="svc-hero__code mono" aria-hidden="true">SEA</p>
+  <div class="svc-hero__copy">
+    <p class="mono svc-hero__crumb"><a href="services.html">Services</a> / Sea freight</p>
+    <h1 class="svc-hero__title" data-lines>Sea freight on a loop that does not skip ports.</h1>
+    <p class="svc-hero__lede">KM Sela 3 calls at the same six ports in the same order every week, with her own crane for the berths that have none. Book a full box, a share of one, or cargo that does not fit in either.</p>
+  </div>
+  <dl class="spec">
+    <div><dt>Vessel</dt><dd>KM Sela 3, 148 TEU, geared</dd></div>
+    <div><dt>Departs</dt><dd>Monday 06:00, Teluk Ambar</dd></div>
+    <div><dt>Cut-off</dt><dd>Saturday 14:00, any Selat gate</dd></div>
+    <div><dt>Loop</dt><dd>604 nm, 6 days</dd></div>
+  </dl>
+</section>
+
+<figure class="wide frame">
+  <img src="/assets/logistics/657.jpg" width="1200" height="900" alt="A small cargo ship on a dark, choppy sea under an overcast sky" loading="lazy" decoding="async">
+  <figcaption class="mono"><span>IMG 657</span> Leg four in a westerly swell.</figcaption>
+</figure>
+
+<section class="svc-map">
+  <div class="svc-map__copy">
+    <h2 class="h2">Where she calls</h2>
+    <p>The highlighted lanes are the loop. Feeder ports join through Rakit on the ro-ro, so a box for Kalong can start its trip on a truck.</p>
+    <a class="link" href="network.html">Open the full network chart</a>
+  </div>
+  <div class="svc-map__chart frame frame--navy">{{chart id="sea-chart" mode="static" focus="TAM-SLB,SLB-KLG,KLG-WTD,WTD-NRA,NRA-LTR,LTR-TAM" title="Sea freight lanes" desc="The six legs of the weekly loop highlighted on the Saruma chart."}}</div>
+</section>
+
+<section class="options" aria-labelledby="opt-h">
+  <h2 id="opt-h" class="h2">What you can book</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-labelledby="opt-h">
+    <table class="table">
+      <thead><tr><th scope="col">Product</th><th scope="col">For</th><th scope="col">Priced by</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">FCL 20 ft / 40 ft</th><td>One shipper fills the box</td><td>Per box, per leg</td></tr>
+        <tr><th scope="row">LCL shared box</th><td>Pallets and crates, from 1 m³</td><td>Per m³ or per 1,000 kg</td></tr>
+        <tr><th scope="row">Reefer 20 ft</th><td>Fish, produce, vaccines</td><td>Per box, plug hours extra</td></tr>
+        <tr><th scope="row">Break bulk</th><td>Steel, timber, vehicles, gensets</td><td>Per freight tonne</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="steps" aria-labelledby="steps-h">
+  <h2 id="steps-h" class="h2">From gate to hook</h2>
+  <ol class="steps__list">
+    <li class="slip"><h3>Gate in</h3><p>Deliver to any Selat gate before Saturday 14:00, or let our truck collect. Every unit is weighed.</p></li>
+    <li class="slip"><h3>Stow plan</h3><p>Sunday the chief officer stows by port order, so your box comes off without moving anyone else’s.</p></li>
+    <li class="slip"><h3>Discharge</h3><p>The ship’s crane lands it on the quay. Free time is three days before storage starts.</p></li>
+  </ol>
+</section>
+
+<nav class="next" aria-label="Next service">
+  <a class="next__link" href="service-road.html"><span class="mono">Next service</span><span class="next__name">Inter-island trucking</span><span class="next__arrow" aria-hidden="true">→</span></a>
+</nav>

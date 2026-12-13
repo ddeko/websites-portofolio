@@ -1,0 +1,49 @@
+title: Network | Selat Lines ports and lanes in the Saruma islands
+description: Chart of the Selat Lines network: seven ports, the six-leg weekly loop, four ro-ro feeder lanes from Rakit, with berths, depths, cranes and gate hours.
+page: network
+nav: network
+og: 851
+---
+<section class="page-hero page-hero--tight">
+  <p class="page-hero__code mono">Doc NET-07 / Chart and port list</p>
+  <h1 class="page-hero__title" data-lines>Seven ports, one loop, four short crossings.</h1>
+  <dl class="docbox mono"><div><dt>Ports</dt><dd>7 on 6 islands</dd></div><div><dt>Weekly loop</dt><dd>6 legs, 604 nm</dd></div><div><dt>Feeders</dt><dd>4 ro-ro lanes from Rakit</dd></div><div><dt>Islands reached</dt><dd>41 with vans and boats</dd></div></dl>
+</section>
+
+<section class="net" aria-label="Interactive network chart">
+  <div class="net__chart frame frame--navy">
+    {{chart id="net-chart" mode="network" title="Selat Lines network chart" desc="Seven ports: Teluk Ambar, Sela Besar, Rakit, Kalong, Watu Dua, Nara and Lontar. Solid lanes are the weekly loop, dashed lanes are ro-ro feeders from Rakit."}}
+    <p class="net__legend mono"><span class="key key--loop" aria-hidden="true"></span>Weekly loop <span class="key key--feeder" aria-hidden="true"></span>Ro-ro feeder</p>
+  </div>
+  <div class="net__side">
+    <h2 class="h3" id="ports-h">Pick a port</h2>
+    {{portlist}}
+    <article class="port-card" aria-live="polite" data-port-card>
+      <p class="port-card__code mono" data-pc="code">TAM</p>
+      <h3 class="port-card__name" data-pc="name">Teluk Ambar</h3>
+      <p class="port-card__role" data-pc="role">Home port and main hub</p>
+      <dl class="port-card__spec mono">
+        <div><dt>Berths</dt><dd data-pc="berths">6</dd></div>
+        <div><dt>Depth</dt><dd data-pc="depth">11.5 m</dd></div>
+        <div><dt>Cranes</dt><dd data-pc="crane">2 gantry, 4 mobile</dd></div>
+        <div><dt>Gate</dt><dd data-pc="gate">05:00 to 23:00</dd></div>
+        <div><dt>Bonded shed</dt><dd data-pc="bonded">Yes</dd></div>
+        <div><dt>Lanes</dt><dd data-pc="lanes">SLB, LTR, RKT</dd></div>
+      </dl>
+    </article>
+  </div>
+</section>
+
+<section class="network-photos" aria-label="The islands from above">
+  <figure class="frame"><img src="/assets/logistics/851.jpg" width="1200" height="900" alt="Aerial view of a green headland dropping into deep blue water" loading="lazy" decoding="async"><figcaption class="mono"><span>IMG 851</span> Headland north of Sela Besar.</figcaption></figure>
+  <figure class="frame"><img src="/assets/logistics/162.jpg" width="1200" height="900" alt="Aerial view of a dry coastline with a pale sandy bay and shallow reef" loading="lazy" decoding="async"><figcaption class="mono"><span>IMG 162</span> The reef flats off Lontar.</figcaption></figure>
+  <figure class="frame"><img src="/assets/logistics/913.jpg" width="1200" height="900" alt="A single steep rocky island in a calm blue sea" loading="lazy" decoding="async"><figcaption class="mono"><span>IMG 913</span> The outer rock at Watu Dua.</figcaption></figure>
+</section>
+
+<section class="port-table" aria-labelledby="pt-h">
+  <div class="section-head">
+    <h2 id="pt-h" class="h2">Port list</h2>
+    <p>Depths are at lowest astronomical tide. Lontar is a beach landing, so check the tide table before booking heavy lifts.</p>
+  </div>
+  <div class="table-wrap" tabindex="0" role="region" aria-labelledby="pt-h">{{porttable}}</div>
+</section>

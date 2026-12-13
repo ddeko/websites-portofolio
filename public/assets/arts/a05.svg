@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 2100" width="1050" height="2100"><defs><pattern id="parang" width="150" height="150" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <rect width="150" height="150" fill="#ede5d3"/>
+    <rect y="0" width="150" height="70" fill="#1f2b55"/>
+    <path d="M 0 60 C 10 10, 60 10, 60 35 C 60 55, 30 55, 30 40" stroke="#ede5d3" stroke-width="7" fill="none"/>
+    <path d="M 75 60 C 85 10, 135 10, 135 35 C 135 55, 105 55, 105 40" stroke="#ede5d3" stroke-width="7" fill="none"/>
+    <path d="M 0 12 H 150" stroke="#6b3e22" stroke-width="5"/>
+    <rect y="84" width="150" height="10" fill="#6b3e22"/>
+    <g fill="#6b3e22"><path d="M 37 115 l 12 12 l -12 12 l -12 -12 Z"/><path d="M 112 115 l 12 12 l -12 12 l -12 -12 Z"/></g>
+    <rect y="146" width="150" height="4" fill="#1f2b55"/>
+  </pattern><filter id="cr"><feTurbulence type="turbulence" baseFrequency="0.018" numOctaves="2" seed="21" result="t"/><feColorMatrix in="t" type="matrix" values="0 0 0 0 0.12  0 0 0 0 0.17  0 0 0 0 0.33  -2.2 0 0 0 0.34"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  <filter id="ro" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="3" result="t"/>
+    <feDisplacementMap in="SourceGraphic" in2="t" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="gr" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.15 0"/>
+    <feComposite in2="SourceGraphic" operator="in"/>
+    <feBlend in2="SourceGraphic" mode="multiply"/>
+  </filter></defs><g filter="url(#ro)"><rect width="1050" height="2100" fill="url(#parang)"/></g><rect x="0" y="0" width="1050" height="70" fill="#6b3e22"/><rect x="0" y="2030" width="1050" height="70" fill="#6b3e22"/><rect width="1050" height="2100" fill="#fff" filter="url(#cr)"/><rect width="1050" height="2100" fill="#fff" filter="url(#gr)" style="mix-blend-mode:multiply"/></svg>

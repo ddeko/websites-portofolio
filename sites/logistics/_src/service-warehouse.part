@@ -1,0 +1,62 @@
+title: Warehousing | Selat Lines bonded storage in three Saruma ports
+description: Bonded and general warehousing next to the berth in three Saruma ports: 14,200 m² of racking, cross-dock, pick and pack and customs release.
+page: service
+nav: services
+og: 1033
+---
+<section class="svc-hero" style="--c:var(--navy);--t:var(--ground)">
+  <p class="svc-hero__code mono" aria-hidden="true">SHELF</p>
+  <div class="svc-hero__copy">
+    <p class="mono svc-hero__crumb"><a href="services.html">Services</a> / Warehousing</p>
+    <h1 class="svc-hero__title" data-lines>Sheds a forklift ride from the ship.</h1>
+    <p class="svc-hero__lede">Our three warehouses sit inside the port fence. Imports can wait under bond until duty is paid, and stock for the islands is picked the night before the truck or ship leaves.</p>
+  </div>
+  <dl class="spec">
+    <div><dt>Sites</dt><dd>TAM 8,000 m², SLB 3,600 m², WTD 2,600 m²</dd></div>
+    <div><dt>Status</dt><dd>Customs bonded, all three</dd></div>
+    <div><dt>Hours</dt><dd>Gate 05:00 to 23:00</dd></div>
+    <div><dt>System</dt><dd>Live stock list on your waybill</dd></div>
+  </dl>
+</section>
+
+<figure class="wide frame">
+  <img src="/assets/logistics/1033.jpg" width="1200" height="900" alt="A long symmetrical concourse with escalators and tall windows, seen in low light" loading="lazy" decoding="async">
+  <figcaption class="mono"><span>IMG 1033</span> Long aisles, low light.</figcaption>
+</figure>
+
+<section class="svc-map">
+  <div class="svc-map__copy">
+    <h2 class="h2">Three sheds on the loop</h2>
+    <p>Teluk Ambar for the west and the bridge, Sela Besar for the north, Watu Dua for reefer cargo coming in from the east gate.</p>
+    <a class="link" href="network.html">Open the full network chart</a>
+  </div>
+  <div class="svc-map__chart frame frame--navy">{{chart id="shelf-chart" mode="static" focus="TAM,SLB,WTD" title="Warehouse ports" desc="Teluk Ambar, Sela Besar and Watu Dua highlighted, the three ports with bonded Selat warehouses."}}</div>
+</section>
+
+<section class="options" aria-labelledby="opt-h">
+  <h2 id="opt-h" class="h2">What you can book</h2>
+  <div class="table-wrap" tabindex="0" role="region" aria-labelledby="opt-h">
+    <table class="table">
+      <thead><tr><th scope="col">Product</th><th scope="col">For</th><th scope="col">Priced by</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Bonded storage</th><td>Imports awaiting duty</td><td>Per pallet, per week</td></tr>
+        <tr><th scope="row">General storage</th><td>Island stock, seasonal goods</td><td>Per pallet, per week</td></tr>
+        <tr><th scope="row">Cross-dock</th><td>Ship to truck in one shift</td><td>Per pallet handled</td></tr>
+        <tr><th scope="row">Pick and pack</th><td>Orders for village shops</td><td>Per order line</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="steps" aria-labelledby="steps-h">
+  <h2 id="steps-h" class="h2">How stock moves</h2>
+  <ol class="steps__list">
+    <li class="slip"><h3>Receive</h3><p>Counted, labelled with the waybill and put away the same day it lands.</p></li>
+    <li class="slip"><h3>Hold</h3><p>See quantities and locations on your waybill page. Bonded stock shows its customs status.</p></li>
+    <li class="slip"><h3>Release</h3><p>Send the order by 16:00 and it leaves on the next truck or sailing.</p></li>
+  </ol>
+</section>
+
+<nav class="next" aria-label="Next service">
+  <a class="next__link" href="service-lastmile.html"><span class="mono">Next service</span><span class="next__name">Last mile</span><span class="next__arrow" aria-hidden="true">→</span></a>
+</nav>

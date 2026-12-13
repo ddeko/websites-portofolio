@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500"><defs>
+  <linearGradient id="lJg" x1="0" x2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".75"/>
+    <stop offset=".18" stop-color="#ec8a94" stop-opacity=".55"/>
+    <stop offset=".55" stop-color="#ec8a94" stop-opacity=".78"/>
+    <stop offset=".86" stop-color="#b8495a" stop-opacity=".85"/>
+    <stop offset="1" stop-color="#fff" stop-opacity=".6"/>
+  </linearGradient>
+  <linearGradient id="lJl" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ec8a94" stop-opacity=".25"/>
+    <stop offset="1" stop-color="#b8495a" stop-opacity=".95"/>
+  </linearGradient>
+  <linearGradient id="lJc" x1="0" x2="1">
+    <stop offset="0" stop-color="#2a1c22"/>
+    <stop offset=".35" stop-color="#fff" stop-opacity=".55"/>
+    <stop offset=".5" stop-color="#2a1c22"/>
+    <stop offset="1" stop-color="#0f2a1f" stop-opacity=".9"/>
+  </linearGradient>
+  <radialGradient id="lJs" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#0f2a1f" stop-opacity=".32"/>
+    <stop offset="1" stop-color="#0f2a1f" stop-opacity="0"/>
+  </radialGradient>
+</defs><ellipse cx="200" cy="452" rx="52" ry="9" fill="url(#lJs)"/>
+  <rect x="172" y="70" width="56" height="170" rx="12" fill="url(#lJc)"/>
+  <rect x="166" y="236" width="68" height="214" rx="14" fill="url(#lJg)"/>
+  <rect x="174" y="252" width="52" height="190" rx="10" fill="url(#lJl)"/>
+  <rect x="176" y="330" width="48" height="74" rx="5" fill="#f4f7f2" opacity=".9"/>
+  <text x="200" y="372" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#0f2a1f">embun</text>
+  <rect x="172" y="250" width="9" height="180" rx="4.5" fill="#fff" opacity=".55"/><rect x="188" y="260" width="3" height="108" rx="1.5" fill="#fff" opacity=".35"/></svg>

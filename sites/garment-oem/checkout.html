@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout | Sandang Works</title>
+  <meta name="description" content="Company details, freight and payment for your Sandang Works order." />
+  <meta property="og:title" content="Checkout | Sandang Works" />
+  <meta property="og:description" content="Company details, freight and payment for your Sandang Works order." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/garment-oem/755.jpg" />
+  <link rel="canonical" href="https://sandangworks.example/checkout.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#E9EAE5" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23121416'/%3E%3Cpath d='M8 23 L24 9 M8 9 h7 M17 23 h7' stroke='%23E9EAE5' stroke-width='2.4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/site.css" />
+</head>
+<body data-page="checkout">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="site-header" class="site-header"></header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <div class="pagehead">
+        <ol class="crumbs" aria-label="Breadcrumb"><li><a href="index.html">Sandang Works</a></li><li><a href="cart.html">Order sheet</a></li><li aria-current="page">Checkout</li></ol>
+        <h1 class="display display--m">Checkout.</h1>
+        <p class="pagehead__aside">Three steps: who is buying, where cartons go, how the deposit is paid. Your details stay in this browser.</p>
+      </div>
+      <div class="co" id="co">
+        <form class="co__form" id="form" novalidate>
+          <p class="formerr" id="formerr" role="alert" tabindex="-1"></p>
+          <section class="co__sec" aria-labelledby="s1">
+            <h2 id="s1"><span>01</span>Buyer</h2>
+            <div class="fields">
+              <div class="field"><label for="f-name">Contact name</label><input class="input" id="f-name" name="name" autocomplete="name" required><p class="field__err" id="e-name"></p></div>
+              <div class="field"><label for="f-company">Company</label><input class="input" id="f-company" name="company" autocomplete="organization" required><p class="field__err" id="e-company"></p></div>
+              <div class="field"><label for="f-email">Work email</label><input class="input" id="f-email" name="email" type="email" autocomplete="email" required><p class="field__err" id="e-email"></p></div>
+              <div class="field"><label for="f-phone">Phone or WhatsApp</label><input class="input" id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required><p class="field__err" id="e-phone"></p></div>
+              <div class="field full"><label for="f-npwp">NPWP for faktur pajak <span class="muted">(optional)</span></label><input class="input" id="f-npwp" name="npwp" inputmode="numeric" aria-describedby="h-npwp"><p class="field__hint" id="h-npwp">15 or 16 digits. Leave blank for overseas buyers.</p></div>
+            </div>
+          </section>
+          <section class="co__sec" aria-labelledby="s2">
+            <h2 id="s2"><span>02</span>Delivery</h2>
+            <div class="fields">
+              <div class="field full"><label for="f-address">Street address or warehouse</label><input class="input" id="f-address" name="address" autocomplete="street-address" required><p class="field__err" id="e-address"></p></div>
+              <div class="field"><label for="f-city">City</label><input class="input" id="f-city" name="city" autocomplete="address-level2" required><p class="field__err" id="e-city"></p></div>
+              <div class="field"><label for="f-postal">Postal code</label><input class="input" id="f-postal" name="postal" autocomplete="postal-code" inputmode="numeric" required><p class="field__err" id="e-postal"></p></div>
+              <div class="field full"><label for="f-country">Country</label>
+                <select class="select" id="f-country" name="country" autocomplete="country-name" required>
+                  <option value="">Choose country</option><option>Indonesia</option><option>Singapore</option><option>Malaysia</option><option>Australia</option><option>Japan</option><option>Netherlands</option><option>United States</option><option>Other</option>
+                </select><p class="field__err" id="e-country"></p></div>
+            </div>
+            <fieldset class="fieldset">
+              <legend class="field__label label">Freight</legend>
+              <div class="ship" id="ship"></div>
+              <p class="field__err" id="e-ship"></p>
+            </fieldset>
+          </section>
+          <section class="co__sec" aria-labelledby="s3">
+            <h2 id="s3"><span>03</span>Deposit payment</h2>
+            <div id="pays"></div>
+            <p class="field__err" id="e-pay"></p>
+            <div class="field"><label for="f-notes">Notes for the merchandiser <span class="muted">(optional)</span></label><textarea class="input" id="f-notes" name="notes" rows="3"></textarea></div>
+            <label class="radio"><input type="checkbox" name="terms" id="f-terms" required><span>I accept the 30% deposit and the balance due before dispatch.</span></label>
+            <p class="field__err" id="e-terms"></p>
+          </section>
+        </form>
+        <aside class="co__aside summary" id="aside" aria-labelledby="sum-title"></aside>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script type="module" src="./js/checkout.js"></script>
+</body>
+</html>

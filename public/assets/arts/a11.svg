@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" width="480" height="640"><defs><linearGradient id="clay" x1="0" x2="1"><stop offset="0" stop-color="#5e2c18"/><stop offset=".32" stop-color="#a65a36"/><stop offset=".45" stop-color="#c27a52"/><stop offset=".75" stop-color="#874325"/><stop offset="1" stop-color="#4c2312"/></linearGradient>
+  <radialGradient id="sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  <filter id="gr" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="3" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.3 0"/>
+    <feComposite in2="SourceGraphic" operator="in"/>
+    <feBlend in2="SourceGraphic" mode="multiply"/>
+  </filter></defs><ellipse cx="240" cy="632" rx="180" ry="10" fill="url(#sh)"/><g filter="url(#gr)"><path d="M 190 40 L 290 40 C 292 70, 300 90, 330 120 C 420 200, 470 330, 440 460 C 420 560, 340 610, 300 630 L 180 630 C 140 610, 60 560, 40 460 C 10 330, 60 200, 150 120 C 180 90, 188 70, 190 40 Z" fill="url(#clay)"/></g><path d="M 190 40 L 290 40" stroke="#3d1c0e" stroke-width="8" stroke-linecap="round"/><path d="M 60 330 C 160 350, 320 350, 425 330" stroke="#4c2312" stroke-width="2" fill="none" opacity=".6"/><path d="M 165 170 C 120 240, 110 330, 130 420" stroke="#e7b08a" stroke-width="14" fill="none" opacity=".25" stroke-linecap="round"/></svg>

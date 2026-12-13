@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OEM quote builder | Sandang Works</title>
+  <meta name="description" content="Price a private label run: garment, fabric, GSM, colours, print or embroidery, size split and quantity, with live lead time." />
+  <meta property="og:title" content="OEM quote builder | Sandang Works" />
+  <meta property="og:description" content="Price a private label run: garment, fabric, GSM, colours, print or embroidery, size split and quantity, with live lead time." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/garment-oem/755.jpg" />
+  <link rel="canonical" href="https://sandangworks.example/quote.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#E9EAE5" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23121416'/%3E%3Cpath d='M8 23 L24 9 M8 9 h7 M17 23 h7' stroke='%23E9EAE5' stroke-width='2.4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/site.css" />
+</head>
+<body data-page="quote">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="site-header" class="site-header"></header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <div class="pagehead">
+        <ol class="crumbs" aria-label="Breadcrumb"><li><a href="index.html">Sandang Works</a></li><li aria-current="page">OEM quote</li></ol>
+        <h1 class="display display--m">OEM quote builder.</h1>
+        <p class="pagehead__aside">Set the block, cloth, weight, colours, decoration and size split. The flat redraws, the price walks the tier table and the schedule counts working days to ex-factory. Estimates only; your merchandiser confirms in writing.</p>
+      </div>
+
+      <div class="qb">
+        <form class="qb__controls" id="qb" novalidate aria-label="Quote specification">
+          <fieldset class="qb__group"><legend>Garment block <b id="v-block"></b></legend><div class="seg" id="c-block"></div></fieldset>
+          <div class="qb__group"><div class="field"><label class="qb__h" for="c-fabric">Fabric</label><select class="select" id="c-fabric"></select></div></div>
+          <div class="qb__group"><label class="qb__h" for="c-gsm">Weight <b><output id="v-gsm" for="c-gsm"></output> GSM</b></label><input class="range" type="range" id="c-gsm" step="10" aria-label="Fabric weight in GSM"><div class="ticks mono" id="t-gsm" aria-hidden="true"></div></div>
+          <fieldset class="qb__group"><legend>Colourways <b id="v-colours"></b></legend><div class="swatches" id="c-colours"></div><p class="field__hint">Each colourway is a separate dye lot, minimum 100 pcs. Custom Pantone TCX on request.</p></fieldset>
+          <fieldset class="qb__group"><legend>Decoration <b id="v-method"></b></legend><div class="seg" id="c-method"></div>
+            <div id="c-inks" class="field" hidden><label class="qb__h" for="inks">Ink colours per placement <b><output id="v-inks" for="inks"></output></b></label><input class="range" type="range" id="inks" min="1" max="8" value="1" aria-label="Ink colours per placement"></div>
+            <div id="c-place-wrap"><p class="qb__h" id="place-label">Placement</p><div class="seg" id="c-place" role="group" aria-labelledby="place-label"></div></div>
+          </fieldset>
+          <fieldset class="qb__group"><legend>Size split <b id="v-split"></b></legend>
+            <div class="sizes" id="c-sizes"></div>
+            <div class="sizebar" id="sizebar" aria-hidden="true"></div>
+            <div class="seg"><button type="button" class="chip" data-ratio="1,2,3,2,1">Retail 1:2:3:2:1</button><button type="button" class="chip" data-ratio="1,3,3,2,1">Asia fit 1:3:3:2:1</button><button type="button" class="chip" data-ratio="1,1,1,1,1">Even</button></div>
+          </fieldset>
+          <div class="qb__group"><label class="qb__h" for="c-qty">Quantity <b><output id="v-qty" for="c-qty"></output> pcs</b></label><input class="range" type="range" id="c-qty" min="0" max="1000" step="1" aria-label="Order quantity in pieces"><div class="ticks mono" aria-hidden="true"><span>100</span><span>300</span><span>1k</span><span>3k</span><span>10k</span></div>
+            <div class="field"><label for="c-qtyn" class="field__label">Exact quantity, pieces</label><input class="input mono" type="number" id="c-qtyn" aria-label="Exact quantity in pieces" min="100" max="20000" step="10" inputmode="numeric" style="max-width:10rem"></div></div>
+          <fieldset class="qb__group"><legend>Trims and packing</legend><div class="seg" id="c-trims"></div></fieldset>
+        </form>
+
+        <div class="qb__stage" id="stage" aria-label="Live estimate">
+          <div class="qb__drawing">
+            <figure class="qb__svg" id="svg"></figure>
+            <dl class="qb__legend" id="legend"></dl>
+            <div class="qb__view" role="group" aria-label="Drawing view"><button type="button" data-view="front" aria-pressed="true">Front</button><button type="button" data-view="back" aria-pressed="false">Back</button></div>
+          </div>
+          <dl class="qb__readout" aria-live="polite">
+            <div><dt>Unit, all in</dt><dd id="r-unit">0</dd></div>
+            <div><dt>Order, ex. PPN</dt><dd id="r-total">0</dd></div>
+            <div><dt>Ex-factory</dt><dd id="r-lead">0</dd></div>
+          </dl>
+          <div class="qb__tier">
+            <p class="label"><span>Price breaks</span><span id="r-tier"></span></p>
+            <div class="tierbar" id="tierbar"></div>
+            <div class="tierbar__ticks" id="tierticks" aria-hidden="true"></div>
+            <p class="qb__nudge" id="r-nudge" aria-live="polite"></p>
+          </div>
+          <div class="qb__lead">
+            <p class="label"><span>Schedule, working days</span><span id="r-days"></span></p>
+            <div class="lead" id="lead"></div>
+          </div>
+          <div class="qb__actions">
+            <button type="button" class="btn btn--ink" id="sample" data-fill><span class="btn__fill" aria-hidden="true"></span><span>Order a sample, <span id="r-sample"></span></span></button>
+            <a class="btn btn--ghost" href="#rfq" data-fill><span class="btn__fill" aria-hidden="true"></span><span>Request a formal quote</span></a>
+            <p class="note" id="r-warn" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="qb-dock" aria-hidden="true"><span>Unit <b id="d-unit"></b></span><span>Total <b id="d-total"></b></span></div>
+
+      <section class="rfq" id="rfq" aria-labelledby="rfq-title">
+        <div class="section-head" data-rule>
+          <h2 id="rfq-title" class="h2">Send the spec with your tech pack.</h2>
+          <p class="section-head__aside">The specification above is attached automatically. A merchandiser replies within one working day with a costed quote, fabric options and a sample slot.</p>
+        </div>
+        <form class="rfq__form" id="rfqform" novalidate>
+          <div class="field"><label for="r-company">Company</label><input class="input" id="r-company" name="company" autocomplete="organization" required><p class="field__err" id="e-r-company"></p></div>
+          <div class="field"><label for="r-name">Your name</label><input class="input" id="r-name" name="name" autocomplete="name" required><p class="field__err" id="e-r-name"></p></div>
+          <div class="field"><label for="r-email">Work email</label><input class="input" id="r-email" name="email" type="email" autocomplete="email" required><p class="field__err" id="e-r-email"></p></div>
+          <div class="field"><label for="r-date">Cartons needed by <span class="muted">(optional)</span></label><input class="input" id="r-date" name="date" type="date"></div>
+          <div class="field full">
+            <span class="field__label" id="tp-label">Tech pack</span>
+            <div class="drop" id="drop"><input type="file" id="techpack" multiple accept=".pdf,.ai,.eps,.svg,.png,.jpg,.jpeg,.xlsx,.xls,.zip" aria-labelledby="tp-label tp-help"><b>Drop files or choose from your device</b><span class="field__hint" id="tp-help">PDF, AI, SVG, images, Excel or ZIP, up to 25 MB each. Files stay in your browser in this demo.</span></div>
+            <ul class="files" id="files" aria-live="polite"></ul>
+          </div>
+          <div class="field full"><label for="r-notes">Notes <span class="muted">(optional)</span></label><textarea class="input" id="r-notes" name="notes" rows="4" placeholder="Fit references, trims, packing, retailer compliance"></textarea></div>
+          <div class="full"><button type="submit" class="btn btn--ink" data-fill><span class="btn__fill" aria-hidden="true"></span><span>Send request for quote</span><span class="arrow" aria-hidden="true">→</span></button></div>
+        </form>
+        <aside class="rfq__aside">
+          <div class="success" id="rfq-ok" hidden tabindex="-1"></div>
+          <div class="panel"><h3>What a tech pack should hold</h3>
+            <ul class="steps"><li>Flat sketches, front and back, with callouts</li><li>Graded size spec in cm and tolerances</li><li>Fabric, GSM, composition and colour standard</li><li>Artwork files with placement and size</li><li>Labels, trims, packing and carton marks</li></ul>
+          </div>
+        </aside>
+      </section>
+    </div>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script type="module" src="./js/quote.js"></script>
+</body>
+</html>

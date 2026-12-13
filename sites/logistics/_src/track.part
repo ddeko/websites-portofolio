@@ -1,0 +1,56 @@
+title: Track a waybill (demo) | Selat Lines
+description: Demo shipment tracker for Selat Lines. Enter a sample waybill number to see every scan from gate to door on a timeline. No real shipments are shown.
+page: track
+nav: track
+og: 1038
+---
+<section class="track">
+  <div class="track__head">
+    <p class="page-hero__code mono">Doc TRK / Demo tracker</p>
+    <h1 class="page-hero__title" data-lines>Track a waybill.</h1>
+    <p class="track__demo"><strong class="stamp">Demo</strong> This tracker is a design demo. It makes up a believable trip for any number in the format below and never looks up real cargo.</p>
+  </div>
+
+  <form class="waybill-form waybill-form--big" data-track-form novalidate>
+    <label class="waybill-form__label mono" for="wb">Waybill no.</label>
+    <input class="waybill-form__input mono" id="wb" name="wb" type="text" placeholder="SLT-0000-0000" autocomplete="off" spellcheck="false" aria-describedby="wb-hint wb-err" required pattern="[Ss][Ll][Tt]-?\d{4}-?\d{4}">
+    <button class="btn btn--orange" type="submit"><span>Track</span></button>
+    <p class="field__hint mono" id="wb-hint">Format SLT-0000-0000. Try a sample:
+      <button type="button" class="chip mono" data-sample="SLT-4471-0920">SLT-4471-0920</button>
+      <button type="button" class="chip mono" data-sample="SLT-2093-1187">SLT-2093-1187</button>
+      <button type="button" class="chip mono" data-sample="SLT-8810-0402">SLT-8810-0402</button>
+    </p>
+    <p class="field__error" id="wb-err" aria-live="polite"></p>
+  </form>
+
+  <div class="result" data-track-result tabindex="-1" aria-labelledby="res-h">
+    <p class="result__label"><strong class="stamp">Demo</strong><span class="mono" data-r="note">Sample shipment shown. Enter your own number above.</span></p>
+    <div class="result__side">
+    <div class="waybill">
+      <div class="waybill__top">
+        <h2 class="waybill__no mono" id="res-h" data-r="no">SLT-4471-0920</h2>
+        <p class="status" data-r="status">In transit</p>
+      </div>
+      <dl class="waybill__grid mono">
+        <div><dt>From</dt><dd data-r="from"></dd></div>
+        <div><dt>To</dt><dd data-r="to"></dd></div>
+        <div><dt>Service</dt><dd data-r="svc"></dd></div>
+        <div><dt>Pieces</dt><dd data-r="pcs"></dd></div>
+        <div><dt>Weight</dt><dd data-r="kg"></dd></div>
+        <div><dt>ETA</dt><dd data-r="eta"></dd></div>
+      </dl>
+      <div class="waybill__bar" aria-hidden="true"><span data-r="bar"></span></div>
+    </div>
+    <figure class="result__map frame frame--navy">
+      {{chart id="trk-chart" mode="track" title="Route of this shipment" desc="The loop legs this shipment travels, with the current leg highlighted."}}
+      <figcaption class="mono"><span>Route on the weekly loop</span><span data-r="legs"></span></figcaption>
+    </figure>
+    </div>
+    <ol class="timeline" data-r="timeline"></ol>
+  </div>
+</section>
+
+<aside class="track-help">
+  <h2 class="h3">Lost the number?</h2>
+  <p>It is on the email we sent when you booked and printed above the barcode on every label. The ops desk can find it from your company name and the date: <span class="mono">+62 811 0000 4471</span> (fictional).</p>
+</aside>

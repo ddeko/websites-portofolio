@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pay deposit | Sandang Works</title>
+  <meta name="description" content="Pay the 30% deposit for your Sandang Works order by QRIS, virtual account, e-wallet, card, PayPal or wire." />
+  <meta property="og:title" content="Pay deposit | Sandang Works" />
+  <meta property="og:description" content="Pay the 30% deposit for your Sandang Works order by QRIS, virtual account, e-wallet, card, PayPal or wire." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/garment-oem/755.jpg" />
+  <link rel="canonical" href="https://sandangworks.example/payment.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#E9EAE5" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23121416'/%3E%3Cpath d='M8 23 L24 9 M8 9 h7 M17 23 h7' stroke='%23E9EAE5' stroke-width='2.4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/site.css" />
+</head>
+<body data-page="payment">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="site-header" class="site-header"></header>
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <div class="pagehead">
+        <ol class="crumbs" aria-label="Breadcrumb"><li><a href="index.html">Sandang Works</a></li><li><a href="orders.html">Orders</a></li><li aria-current="page">Payment</li></ol>
+        <h1 class="display display--m">Pay the deposit.</h1>
+        <p class="pagehead__aside" id="pay-aside">Your line slot is held while the timer runs.</p>
+      </div>
+      <div class="pay-page" id="pay"></div>
+    </div>
+    <div class="modal" id="otp-modal" hidden>
+      <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="otp-title">
+        <h2 id="otp-title" class="h3">Confirm with your bank</h2>
+        <p>Your bank sent a one time code to the phone on file. <span class="demo">Demo code 123456</span></p>
+        <form id="otp-form" class="field" novalidate>
+          <label for="otp">One time code</label>
+          <input class="input mono" id="otp" name="otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6">
+          <p class="field__err" id="otp-err" role="alert"></p>
+          <button class="btn btn--ink" type="submit" data-testid="otp-submit" data-fill><span class="btn__fill" aria-hidden="true"></span><span>Verify and pay</span></button>
+          <button class="textbtn" type="button" id="otp-cancel">Cancel</button>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script type="module" src="./js/payment.js"></script>
+</body>
+</html>

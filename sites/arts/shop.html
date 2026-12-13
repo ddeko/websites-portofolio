@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>{const q=(e)=>{const v=e.viewTransition;if(v){v.ready.catch(()=>{});v.finished.catch(()=>{});v.updateCallbackDone&&v.updateCallbackDone.catch(()=>{});}};addEventListener("pagereveal",q);addEventListener("pageswap",q);}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Works for sale | Galeri Sela</title>
+  <meta name="description" content="Twelve works for sale at Galeri Sela, Yogyakarta: paintings, batik, photographs and ceramics, filtered by medium or artist, or compared at true scale.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Galeri Sela">
+  <meta property="og:title" content="Works for sale | Galeri Sela">
+  <meta property="og:description" content="Twelve works for sale at Galeri Sela, Yogyakarta: paintings, batik, photographs and ceramics, filtered by medium or artist, or compared at true scale.">
+  <meta property="og:image" content="/assets/arts/523.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://galerisela.example/shop.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Crect x='7' y='5' width='17' height='21' fill='none' stroke='%23141414' stroke-width='2.5'/%3E%3Ccircle cx='26' cy='27' r='4' fill='%23c41e16'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>/* view transitions only between gallery pages; swallow aborted-transition rejections */(function(){var q=function(v){if(!v)return;[v.ready,v.finished,v.updateCallbackDone].forEach(function(p){p&&p.catch(function(){})})};var g=/(\/|index|shop|product|artists)(\.html)?$/;addEventListener('pagereveal',function(e){q(e.viewTransition)});addEventListener('pageswap',function(e){var v=e.viewTransition;q(v);var to=e.activation&&e.activation.entry&&e.activation.entry.url;if(v&&(!to||!g.test(new URL(to).pathname)||!g.test(location.pathname)))v.skipTransition()})})();</script>
+  <script type="module" src="js/shop.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+    <div class="wrap">
+      <div class="phead">
+        <h1>The <em>catalogue</em></h1>
+        <p>Twelve works by six artists: unique paintings, batik and ceramics, and photographs in numbered editions. Every price includes a signed certificate of authenticity.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button type="button" class="filters__toggle" aria-expanded="false" aria-controls="filters-panel"><span>Filter and sort</span> <span class="filters__sum" id="f-sum">All works</span></button>
+        <div class="filters__panel" id="filters-panel" role="group" aria-label="Filter and sort works">
+        <div class="filters__head"><p class="filters__title">Filter and sort</p><button type="button" class="link-btn" data-fclose>Close</button></div>
+        <div class="chips" role="group" aria-label="Medium">
+          <button type="button" class="chip" data-kind="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-kind="painting" aria-pressed="false">Painting</button>
+          <button type="button" class="chip" data-kind="paper" aria-pressed="false">On paper</button>
+          <button type="button" class="chip" data-kind="textile" aria-pressed="false">Textile</button>
+          <button type="button" class="chip" data-kind="photo" aria-pressed="false">Photography</button>
+          <button type="button" class="chip" data-kind="ceramic" aria-pressed="false">Ceramics</button>
+        </div>
+        <label class="sel">Artist <select id="f-artist"><option value="">All artists</option></select></label>
+        <label class="check"><input type="checkbox" id="f-avail"> Available only</label>
+        <label class="check"><input type="checkbox" id="f-show"> In the current show</label>
+        <div class="filters__end">
+          <div class="toggle-scale" role="group" aria-label="Picture size">
+            <button type="button" data-scale="fit" aria-pressed="true">Fitted</button><button type="button" data-scale="true" aria-pressed="false">True scale</button>
+          </div>
+          <label class="sel">Sort <select id="f-sort">
+            <option value="hang">Hang order</option><option value="price-asc">Price, low to high</option><option value="price-desc">Price, high to low</option>
+            <option value="new">Newest first</option><option value="size">Largest first</option></select></label>
+        </div>
+        <button type="button" class="btn btn--wide filters__done" data-fclose><span>Show works</span></button>
+        </div>
+      </div>
+      <div class="filters__scrim" data-fclose hidden></div>
+      <p class="count-line" aria-live="polite" id="count">12 works</p>
+      <p class="scale-note" id="scale-note" hidden>True scale: every picture uses the same centimetre, so a 24 cm vessel sits beside a 210 cm batik as it would in the room.</p>
+      <div class="grid" id="grid"></div>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+</body>
+</html>

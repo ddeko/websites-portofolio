@@ -1,0 +1,7 @@
+node_modules
+dist
+.shots
+.photos
+test-results
+playwright-report
+.vercel

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shop all skincare: serums, sunscreen, lip tint and routines | Embun</title>
+  <meta name="description" content="Thirteen formulas built on Indonesian botanicals. Filter by skin type, compare doses and ratings, subscribe to save 10%.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Embun">
+  <meta property="og:title" content="Shop all skincare: serums, sunscreen, lip tint and routines | Embun">
+  <meta property="og:description" content="Thirteen formulas built on Indonesian botanicals. Filter by skin type, compare doses and ratings, subscribe to save 10%.">
+  <meta property="og:image" content="/assets/beauty/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#e2ece5">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23e2ece5'/%3E%3Cpath d='M16 5c5 7 8.5 11 8.5 15.2a8.5 8.5 0 0 1-17 0C7.5 16 11 12 16 5z' fill='%230f2a1f'/%3E%3Cellipse cx='13' cy='19' rx='2' ry='3' fill='%23e2ece5' opacity='.6'/%3E%3C/svg%3E">
+  <link rel="canonical" href="https://embun.example/shop.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/hedviglettersserif/v7/OD5cuN2I2mekHmyoU1Kj2AXOd5_7v7gIDn_wghc.woff2">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="./css/embun.css">
+  <script type="module" src="./js/pages/shop.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Embun (fictional concept store)","url":"/sites/beauty/","logo":"/assets/beauty/og.jpg","description":"Concept skincare brand built on Indonesian botanicals, made for a design portfolio."}</script>
+</head>
+<body>
+<main id="main" tabindex="-1">
+  <div class="wrap page-head">
+    <h1 class="h-xl">The range, all thirteen</h1>
+    <div class="head-plate">
+      <p class="lede">Every bottle lists its key actives with the dose. Filter by what your skin does on a humid afternoon.</p>
+      <p class="shop-intro">Two cleansers from Rp129.000, a toner and a turmeric essence, three serums for repair, brightening and night resurfacing, an SPF 50 sunscreen, a lip and cheek tint in four fruit shades, two body products and two routines that save up to Rp137.000.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="filters glass" role="region" aria-label="Filter and sort">
+      <div class="chips" id="chips" role="group" aria-label="Category"></div>
+      <div class="filters__sel">
+        <label class="sr-only" for="skin">Skin type</label>
+        <select class="select" id="skin">
+          <option value="">All skin types</option><option>Oily</option><option>Combination</option><option>Dry</option><option>Sensitive</option><option>Acne-prone</option><option>Body</option>
+        </select>
+        <label class="sr-only" for="sort">Sort</label>
+        <select class="select" id="sort">
+          <option value="featured">Featured</option><option value="price-asc">Price, low to high</option><option value="price-desc">Price, high to low</option><option value="rating">Highest rated</option>
+        </select>
+      </div>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+  </div>
+</main>
+</body>
+</html>
